@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXA Digital - SEO Workflow Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+    color: #1a1a2e;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  .logo-area {
+    margin-bottom: 12px;
+  }
+  .logo-area svg {
+    width: 56px;
+    height: 56px;
+  }
+  h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 6px;
+  }
+  h1 span {
+    background: linear-gradient(135deg, #9354ff, #b07aff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .subtitle {
+    color: #5a5272;
+    font-size: 1.05rem;
+    margin-bottom: 48px;
+    font-weight: 400;
+  }
+  .cards {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 820px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e2d8f5;
+    border-radius: 16px;
+    padding: 36px 32px;
+    width: 370px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #9354ff, #b07aff);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+  }
+  .card:hover {
+    border-color: #9354ff;
+    box-shadow: 0 8px 32px rgba(147, 84, 255, 0.12);
+    transform: translateY(-3px);
+  }
+  .card:hover::before { opacity: 1; }
+  .card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #e9ddff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    font-size: 22px;
+  }
+  .card h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1a1a2e;
+  }
+  .card p {
+    font-size: 0.9rem;
+    color: #5a5272;
+    line-height: 1.55;
+  }
+  .card .badge {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background: #e9ddff;
+    color: #9354ff;
+  }
+  .footer {
+    margin-top: 60px;
+    color: #8a80a0;
+    font-size: 0.82rem;
+  }
+  @media (max-width: 800px) {
+    .cards { flex-direction: column; align-items: center; }
+    h1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+  <div class="logo-area">
+    <svg viewBox="0 0 56 56" fill="none">
+      <rect width="56" height="56" rx="14" fill="#9354ff"/>
+      <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="white" font-family="Poppins,sans-serif" font-weight="800" font-size="22">N</text>
+    </svg>
+  </div>
+  <h1><span>NEXA</span> SEO Workflow Hub</h1>
+  <p class="subtitle">Internal SEO Operations & AI Tools Dashboard</p>
+
+  <div class="cards">
+    <a href="workflow.html" class="card">
+      <div class="card-icon">&#9881;</div>
+      <h2>SEO Workflow Chart</h2>
+      <p>Complete 9-stage SEO delivery workflow from client onboarding through reporting and escalation management.</p>
+      <span class="badge">Phase 1 &mdash; Workflow</span>
+    </a>
+    <a href="ai-tools.html" class="card">
+      <div class="card-icon">&#9889;</div>
+      <h2>AI Tools & My Tools</h2>
+      <p>27 internal AI tool suggestions mapped to each workflow stage, plus your personal tool links panel.</p>
+      <span class="badge">Phase 2 + 3 &mdash; AI & Tools</span>
+    </a>
+  </div>
+
+  <p class="footer">NEXA Digital &mdash; SEO Operations</p>
+</body>
+</html>
