@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXA SEO Team – Complete Workflow Chart</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+  :root {
+    --nexa-primary: #9354ff;
+    --nexa-light: #e9ddff;
+    --nexa-bg: #ffffff;
+    --nexa-card: #ffffff;
+    --nexa-border: #e2d8f5;
+    --nexa-border-light: #f0eaf8;
+    --nexa-text: #1a1a2e;
+    --nexa-text-secondary: #5a5272;
+    --nexa-text-muted: #8a80a0;
+    --nexa-white: #ffffff;
+    --nexa-black: #1a1a2e;
+    --nexa-primary-06: rgba(147, 84, 255, 0.06);
+    --nexa-primary-10: rgba(147, 84, 255, 0.10);
+    --nexa-primary-15: rgba(147, 84, 255, 0.15);
+    --nexa-primary-25: rgba(147, 84, 255, 0.25);
+    --nexa-light-40: rgba(233, 221, 255, 0.40);
+    --nexa-light-60: rgba(233, 221, 255, 0.60);
+    --nexa-surface: #faf8ff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--nexa-bg);
+    color: var(--nexa-text);
+    padding: 40px 20px;
+    min-height: 100vh;
+  }
+
+  .container { max-width: 1400px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 50px;
+    padding: 44px 30px;
+    background: var(--nexa-surface);
+    border: 1px solid var(--nexa-border);
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--nexa-primary), var(--nexa-light), var(--nexa-primary));
+  }
+  .header .logo {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--nexa-primary);
+    margin-bottom: 10px;
+  }
+  .header h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--nexa-black);
+    margin-bottom: 8px;
+  }
+  .header h1 span {
+    background: linear-gradient(135deg, var(--nexa-primary), #b07aff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .header p {
+    font-size: 0.95rem;
+    color: var(--nexa-text-secondary);
+    font-weight: 400;
+  }
+  .header .badge {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 6px 18px;
+    background: var(--nexa-primary-10);
+    border: 1px solid var(--nexa-primary-25);
+    border-radius: 20px;
+    font-size: 0.78rem;
+    color: var(--nexa-primary);
+    font-weight: 600;
+  }
+
+  /* Main Flow */
+  .main-flow {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    align-items: center;
+  }
+
+  .flow-connector {
+    width: 3px;
+    height: 36px;
+    background: linear-gradient(180deg, var(--nexa-primary), var(--nexa-light));
+    position: relative;
+  }
+  .flow-connector::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0; height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-top: 9px solid var(--nexa-light);
+  }
+
+  /* Stage Card */
+  .stage-card {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--nexa-border);
+    background: var(--nexa-white);
+    box-shadow: 0 2px 12px rgba(147,84,255,0.06);
+  }
+
+  .stage-header {
+    padding: 20px 28px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid var(--nexa-border-light);
+    background: var(--nexa-surface);
+  }
+  .stage-number {
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: var(--nexa-white);
+    flex-shrink: 0;
+    background: linear-gradient(135deg, var(--nexa-primary), #b07aff);
+  }
+  .stage-header h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--nexa-black);
+  }
+  .stage-header .subtitle {
+    font-size: 0.78rem;
+    color: var(--nexa-text-muted);
+    font-weight: 400;
+    margin-top: 2px;
+  }
+
+  .stage-body { padding: 24px 28px; }
+
+  /* Task Flow */
+  .task-flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+  .task-item {
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid var(--nexa-border);
+    background: var(--nexa-primary-06);
+    color: var(--nexa-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    line-height: 1.3;
+  }
+  .task-item .icon { font-size: 1rem; flex-shrink: 0; }
+  .task-arrow {
+    color: var(--nexa-text-muted);
+    font-size: 1.2rem;
+    font-weight: 300;
+    flex-shrink: 0;
+  }
+
+  /* Team badges */
+  .team-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+  .team-badge {
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: var(--nexa-light);
+    border: 1px solid var(--nexa-border);
+    color: var(--nexa-primary);
+  }
+
+  /* Tools row */
+  .tools-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+  }
+  .tool-tag {
+    padding: 3px 10px;
+    border-radius: 5px;
+    font-size: 0.68rem;
+    font-weight: 500;
+    background: var(--nexa-surface);
+    border: 1px solid var(--nexa-border-light);
+    color: var(--nexa-text-muted);
+  }
+
+  /* Cycle indicator */
+  .cycle-indicator {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background: var(--nexa-primary-06);
+    border: 1px dashed var(--nexa-primary-25);
+    border-radius: 12px;
+    margin-top: 16px;
+    font-size: 0.8rem;
+    color: var(--nexa-primary);
+    font-weight: 500;
+  }
+  .cycle-indicator .cycle-icon { font-size: 1.2rem; }
+
+  /* Section divider */
+  .section-divider {
+    text-align: center;
+    padding: 30px 0 10px;
+    position: relative;
+  }
+  .section-divider span {
+    background: var(--nexa-bg);
+    padding: 0 20px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--nexa-text-muted);
+    position: relative;
+    z-index: 1;
+  }
+  .section-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--nexa-border), transparent);
+  }
+
+  /* Parallel branches */
+  .parallel-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    width: 100%;
+  }
+  @media (max-width: 900px) {
+    .parallel-section { grid-template-columns: 1fr; }
+  }
+
+  .or-badge {
+    display: inline-block;
+    padding: 4px 14px;
+    background: var(--nexa-primary-10);
+    border: 1px solid var(--nexa-primary-25);
+    border-radius: 20px;
+    font-size: 0.72rem;
+    color: var(--nexa-primary);
+    font-weight: 600;
+    margin: 0 6px;
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    font-size: 0.76rem;
+    color: var(--nexa-text-muted);
+    border-top: 1px solid var(--nexa-border-light);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">NEXA Digital</div>
+    <h1>SEO Team <span>Workflow</span></h1>
+    <p>Complete Standard Operating Procedure — End-to-End SEO Delivery</p>
+    <div class="badge">Phase 1: Workflow Stages &bull; Version 1.0 &bull; March 2026</div>
+  </div>
+
+  <div class="main-flow">
+
+    <!-- STAGE 1 -->
+    <div class="stage-card">
+      <div class="stage-header">
+        <div class="stage-number">1</div>
+        <div>
+          <h2>Sales Handoff & Client Onboarding</h2>
+          <div class="subtitle">Day 1–3 &bull; New client setup & kick-off</div>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="task-flow">
+          <div class="task-item"><span class="icon">📩</span> Welcome Email & Intro Call</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📋</span> Kick-off Call & Agenda</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔑</span> Access Request (GA4, GSC, CMS, Hosting)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">👥</span> Introduce SEO Team to Client</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🗂️</span> Set Up Project Workspace (Forecaste)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📝</span> Comms Log Setup</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📊</span> Define Reporting Format & Cadence</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📄</span> Contract & SOW Review</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📧</span> 90-Day Expectation Email</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">💰</span> Billing & Invoice Schedule</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📢</span> Internal Briefing to All Teams</div>
+        </div>
+        <div class="team-badges">
+          <span class="team-badge">Account Manager</span>
+          <span class="team-badge">Head of Search</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-connector"></div>
+
+    <!-- STAGE 2 -->
+    <div class="stage-card">
+      <div class="stage-header">
+        <div class="stage-number">2</div>
+        <div>
+          <h2>SEO Audit & Strategy Development</h2>
+          <div class="subtitle">Week 1–2 &bull; Full audit, research & roadmap</div>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="task-flow">
+          <div class="task-item"><span class="icon">🔐</span> Access & Credential Setup</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔍</span> Full Technical Site Audit</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔑</span> Keyword Research (200+ Seeds)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">⚔️</span> Competitor Analysis (Top 5)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📈</span> Baseline Metrics Snapshot</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📄</span> On-Page Audit (Titles, Metas, H-tags)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📍</span> Local SEO Setup (GMB, NAP, Citations)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🏗️</span> Schema / Structured Data Review</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🗺️</span> 90-Day SEO Strategy Roadmap</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🤝</span> Share Strategy with AM</div>
+        </div>
+        <div class="tools-row">
+          <span class="tool-tag">Screaming Frog</span>
+          <span class="tool-tag">Ahrefs</span>
+          <span class="tool-tag">SEMrush</span>
+          <span class="tool-tag">GA4</span>
+          <span class="tool-tag">GSC</span>
+          <span class="tool-tag">Google Keyword Planner</span>
+          <span class="tool-tag">Brightlocal</span>
+          <span class="tool-tag">Rich Results Test</span>
+        </div>
+        <div class="team-badges">
+          <span class="team-badge">SEO Specialist</span>
+          <span class="team-badge">Senior SEO</span>
+          <span class="team-badge">Head of Search</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-connector"></div>
+
+    <!-- STAGE 3 -->
+    <div class="stage-card">
+      <div class="stage-header">
+        <div class="stage-number">3</div>
+        <div>
+          <h2>Pre-Launch SEO Checklist</h2>
+          <div class="subtitle">Before Go-Live &bull; Staging review & sign-off <span class="or-badge">If New / Redesigned Website</span></div>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="task-flow">
+          <div class="task-item"><span class="icon">🔑</span> Keywords Research & Mapping</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🤖</span> Robots.txt Audit</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🗺️</span> XML Sitemap Audit</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔗</span> Canonical Tag Review</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🌐</span> URL Structure Audit</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📱</span> Mobile Responsiveness Check</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🍞</span> Breadcrumb & Markup Validation</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔍</span> Full Staging SEO Review</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🚫</span> No-Index Tags Removal</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">↩️</span> 301 Redirect Mapping</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">⚡</span> Page Speed Baseline</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔗</span> Internal Linking & Alt Text Check</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔒</span> HTTPS & SSL Verification</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">✅</span> Pre-Launch Sign-Off</div>
+        </div>
+        <div class="team-badges">
+          <span class="team-badge">SEO Specialist</span>
+          <span class="team-badge">Developer</span>
+          <span class="team-badge">Head of Search</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-connector"></div>
+
+    <!-- STAGE 4 -->
+    <div class="stage-card">
+      <div class="stage-header">
+        <div class="stage-number">4</div>
+        <div>
+          <h2>Post-Launch SEO Implementation</h2>
+          <div class="subtitle">27-Week Structured Rollout &bull; Full SEO build-out after go-live</div>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="task-flow">
+          <div class="task-item"><span class="icon">🔧</span> Wk 1: GSC Setup & Live Site Review</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📊</span> Wk 2: Analytics, GTM, GA4, Clarity & Keyword Tracking</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📝</span> Wk 3: Meta Titles, Descriptions & Headings</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔍</span> Wk 4–5: Technical Audit & Event Tracking</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🌐</span> Wk 6: URL Recs & Blog Topics</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔗</span> Wk 6–7: Backlink Strategy & Competitor Analysis</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📍</span> Wk 8: Local SEO Optimisation</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📄</span> Wk 9–10: New Page Recs, CTA Audit & CWV</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">⚡</span> Wk 11: Speed & Mobile Audit</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔗</span> Wk 12: Backlink & Content Gap Analysis</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔀</span> Wk 13: Internal Link Optimisation</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📋</span> Wk 14: Page Content Review</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🏗️</span> Wk 15–16: Schema Markup Implementation</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔍</span> Wk 17: GSC Index & Crawling Fixes</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🖼️</span> Wk 18–19: Image, Alt Tags & Links</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔧</span> Wk 20–21: 2nd Technical Audit</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🛒</span> Wk 22–24: Google Merchant Setup</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🎬</span> Wk 25–27: Video Content & Error Audit</div>
+        </div>
+        <div class="tools-row">
+          <span class="tool-tag">GSC</span>
+          <span class="tool-tag">GA4</span>
+          <span class="tool-tag">GTM</span>
+          <span class="tool-tag">Screaming Frog</span>
+          <span class="tool-tag">Ahrefs</span>
+          <span class="tool-tag">SEMrush</span>
+          <span class="tool-tag">SurferSEO</span>
+          <span class="tool-tag">Microsoft Clarity</span>
+          <span class="tool-tag">SEOMonitor</span>
+          <span class="tool-tag">PageSpeed Insights</span>
+          <span class="tool-tag">Google Merchant Center</span>
+        </div>
+        <div class="team-badges">
+          <span class="team-badge">SEO Specialist</span>
+          <span class="team-badge">Junior SEO</span>
+          <span class="team-badge">Developer</span>
+          <span class="team-badge">Senior SEO</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-connector"></div>
+
+    <div class="section-divider"><span>Monthly Ongoing Operations</span></div>
+
+    <!-- STAGE 5 -->
+    <div class="stage-card">
+      <div class="stage-header">
+        <div class="stage-number">5</div>
+        <div>
+          <h2>Monthly SEO Operations</h2>
+          <div class="subtitle">Recurring Monthly &bull; Core SEO execution cycle</div>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="task-flow">
+          <div class="task-item"><span class="icon">📊</span> Rank Tracking Report</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔍</span> GSC Performance Review</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📈</span> GA4 Traffic Analysis</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">⚡</span> Core Web Vitals Check</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔗</span> Backlink Monitoring</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📝</span> On-Page Optimisation (Priority Pages)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📋</span> Content Briefs to Content Team</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🎫</span> Technical Fix Tickets to Dev</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔀</span> Internal Linking Audit</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📄</span> Compile Monthly SEO Report</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🤝</span> Report Review with AM</div>
+        </div>
+        <div class="cycle-indicator">
+          <span class="cycle-icon">🔄</span> Repeats every month — 1st to 10th of month cycle
+        </div>
+        <div class="team-badges">
+          <span class="team-badge">SEO Specialist</span>
+          <span class="team-badge">Senior SEO</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-connector"></div>
+
+    <!-- STAGE 5a & 5b Parallel -->
+    <div class="parallel-section">
+      <div class="stage-card">
+        <div class="stage-header">
+          <div class="stage-number">5a</div>
+          <div>
+            <h2>Technical SEO Checklist</h2>
+            <div class="subtitle">Monthly / Quarterly &bull; Health checks</div>
+          </div>
+        </div>
+        <div class="stage-body">
+          <div class="task-flow">
+            <div class="task-item"><span class="icon">🗺️</span> XML Sitemap</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🤖</span> Robots.txt</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🔗</span> Canonical Tags</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">❌</span> 404 Errors & Redirects</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">⚡</span> Page Speed (LCP, FID, CLS)</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🔒</span> HTTPS & Mixed Content</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">📄</span> Duplicate Content</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🏗️</span> Schema Validation</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">📱</span> Mobile Usability</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🌍</span> Hreflang</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🏛️</span> Site Architecture</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">📜</span> Log File Analysis</div>
+          </div>
+          <div class="team-badges">
+            <span class="team-badge">SEO Specialist</span>
+            <span class="team-badge">Developer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage-card">
+        <div class="stage-header">
+          <div class="stage-number">5b</div>
+          <div>
+            <h2>Off-Page / Backlink Building</h2>
+            <div class="subtitle">Monthly &bull; Link acquisition & outreach</div>
+          </div>
+        </div>
+        <div class="stage-body">
+          <div class="task-flow">
+            <div class="task-item"><span class="icon">🎯</span> Link Prospecting (10+ DR30+)</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">📧</span> Outreach Email Drafting</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">✍️</span> Guest Post Pitching</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">📰</span> Digital PR / HARO</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🔨</span> Broken Link Building</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">⚔️</span> Competitor Backlink Gap</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">✅</span> Link Quality Check</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🚫</span> Disavow Management</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">📊</span> Monthly Link Report</div>
+          </div>
+          <div class="team-badges">
+            <span class="team-badge">SEO Specialist</span>
+            <span class="team-badge">Junior SEO</span>
+            <span class="team-badge">Senior SEO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-connector"></div>
+
+    <!-- STAGE 6 -->
+    <div class="stage-card">
+      <div class="stage-header">
+        <div class="stage-number">6</div>
+        <div>
+          <h2>Content Creation & Publishing Workflow</h2>
+          <div class="subtitle">Monthly &bull; Brief → Write → QA → Publish → Track</div>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="task-flow">
+          <div class="task-item"><span class="icon">🔍</span> Content Gap Analysis</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📅</span> Content Calendar Update</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📋</span> Brief Creation (Keyword, Intent, H-Tags, Metas)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">✍️</span> Content Writing (SEO Standards)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">✅</span> Content Lead QA</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔄</span> Revisions (Max 2 Rounds)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔍</span> SEO Specialist Sign-Off</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">👤</span> AM / Client Approval</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">💻</span> CMS Upload & Formatting</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔎</span> Pre-Publish SEO Check</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🚀</span> Publish</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📢</span> Post-Publish Notification</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📡</span> Submit to GSC for Indexing</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📊</span> Performance Tracking (30/60/90 Days)</div>
+        </div>
+        <div class="tools-row">
+          <span class="tool-tag">SurferSEO</span>
+          <span class="tool-tag">Google Docs</span>
+          <span class="tool-tag">Grammarly</span>
+          <span class="tool-tag">Copyscape</span>
+          <span class="tool-tag">Hemingway</span>
+          <span class="tool-tag">WordPress / CMS</span>
+          <span class="tool-tag">Yoast</span>
+          <span class="tool-tag">Notion</span>
+          <span class="tool-tag">GSC</span>
+        </div>
+        <div class="team-badges">
+          <span class="team-badge">SEO Specialist</span>
+          <span class="team-badge">Content Writer</span>
+          <span class="team-badge">Content Lead</span>
+          <span class="team-badge">Account Manager</span>
+          <span class="team-badge">Developer</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-connector"></div>
+
+    <!-- STAGE 7 -->
+    <div class="stage-card">
+      <div class="stage-header">
+        <div class="stage-number">7</div>
+        <div>
+          <h2>Dev Team – Technical SEO Support</h2>
+          <div class="subtitle">Per SLA &bull; Fix workflow + monthly maintenance</div>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="task-flow">
+          <div class="task-item"><span class="icon">🎫</span> Receive & Triage Ticket</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔄</span> Reproduce in Staging</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔧</span> Fix (Speed, Crawl, Schema, Canonical, SSL, etc.)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">✅</span> Staging QA Before Deploy</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🚀</span> Deploy to Production</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🔍</span> Post-Deploy Verification</div>
+        </div>
+        <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--nexa-border-light);">
+          <div style="font-size: 0.76rem; color: var(--nexa-primary); font-weight: 600; margin-bottom: 10px;">Monthly Maintenance:</div>
+          <div class="task-flow">
+            <div class="task-item"><span class="icon">💾</span> Site Backup</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🔄</span> Plugin/CMS Updates</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🛡️</span> Security Scan</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">📡</span> Uptime Monitoring</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🔗</span> Broken Link Check</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🗃️</span> DB Optimisation</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">☁️</span> CDN & Cache Review</div>
+            <span class="task-arrow">→</span>
+            <div class="task-item"><span class="icon">🔒</span> SSL Expiry Check</div>
+          </div>
+        </div>
+        <div class="team-badges">
+          <span class="team-badge">Developer</span>
+          <span class="team-badge">SEO Specialist</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-connector"></div>
+
+    <!-- STAGE 8 -->
+    <div class="stage-card">
+      <div class="stage-header">
+        <div class="stage-number">8</div>
+        <div>
+          <h2>Reporting & Client Delivery</h2>
+          <div class="subtitle">Monthly &bull; 1st–10th of month cycle</div>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="task-flow">
+          <div class="task-item"><span class="icon">📊</span> SEO Compiles Report (Rankings, Traffic, Backlinks)</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">🤝</span> Report Review with AM</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">✍️</span> AM Personalises with Commentary</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📧</span> Deliver Report to Client</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📞</span> Monthly Client Review Call</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">📝</span> Post-Call Summary Email</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">💾</span> Update CRM / HubSpot</div>
+          <span class="task-arrow">→</span>
+          <div class="task-item"><span class="icon">💰</span> Invoice Client (AED)</div>
+        </div>
+        <div class="tools-row">
+          <span class="tool-tag">Looker Studio</span>
+          <span class="tool-tag">Google Meet / Zoom</span>
+          <span class="tool-tag">Loom</span>
+          <span class="tool-tag">HubSpot</span>
+          <span class="tool-tag">Email</span>
+          <span class="tool-tag">Slack</span>
+        </div>
+        <div class="team-badges">
+          <span class="team-badge">SEO Specialist</span>
+          <span class="team-badge">Account Manager</span>
+          <span class="team-badge">Head of Search</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-connector"></div>
+
+    <!-- STAGE 9 -->
+    <div class="stage-card">
+      <div class="stage-header">
+        <div class="stage-number">9</div>
+        <div>
+          <h2>Escalation & Risk Management</h2>
+          <div class="subtitle">As Needed &bull; Client issues, penalties & delays</div>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="task-flow">
+          <div class="task-item"><span class="icon">🚨</span> Client Threatens to Cancel → Emergency Call + Remediation</div>
+          <span class="task-arrow">|</span>
+          <div class="task-item"><span class="icon">📉</span> Google Penalty / Traffic Drop >20% → Emergency Audit</div>
+          <span class="task-arrow">|</span>
+          <div class="task-item"><span class="icon">⏰</span> Missed Deliverable → Proactive Notification</div>
+          <span class="task-arrow">|</span>
+          <div class="task-item"><span class="icon">📐</span> Scope Creep → Log + Change Order (AED)</div>
+          <span class="task-arrow">|</span>
+          <div class="task-item"><span class="icon">🐌</span> Dev/Content Delay → Flag Lead + Revised ETA</div>
+          <span class="task-arrow">|</span>
+          <div class="task-item"><span class="icon">💳</span> Non-Payment → 7-Day → 14-Day → 30-Day Escalate</div>
+        </div>
+        <div class="team-badges">
+          <span class="team-badge">Account Manager</span>
+          <span class="team-badge">Head of Search</span>
+          <span class="team-badge">All Leads</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Team Structure -->
+  <div style="margin-top: 50px; padding: 30px; background: var(--nexa-surface); border: 1px solid var(--nexa-border); border-radius: 16px; position: relative; overflow: hidden;">
+    <div style="position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--nexa-primary), var(--nexa-light), var(--nexa-primary));"></div>
+    <h3 style="font-size: 1.05rem; font-weight: 700; color: var(--nexa-black); margin-bottom: 16px;">NEXA SEO Team Structure</h3>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px;">
+      <div style="padding: 14px; background: var(--nexa-white); border: 1px solid var(--nexa-border); border-radius: 10px;">
+        <div style="font-weight: 600; color: var(--nexa-primary); font-size: 0.86rem;">Head of Search</div>
+        <div style="font-size: 0.76rem; color: var(--nexa-text-secondary); margin-top: 4px;">Reports to: MD/CEO &bull; Strategy, QA, escalations</div>
+      </div>
+      <div style="padding: 14px; background: var(--nexa-white); border: 1px solid var(--nexa-border); border-radius: 10px;">
+        <div style="font-weight: 600; color: var(--nexa-primary); font-size: 0.86rem;">Senior SEO</div>
+        <div style="font-size: 0.76rem; color: var(--nexa-text-secondary); margin-top: 4px;">Reports to: Head of Search &bull; Manages sub-teams & campaigns</div>
+      </div>
+      <div style="padding: 14px; background: var(--nexa-white); border: 1px solid var(--nexa-border); border-radius: 10px;">
+        <div style="font-weight: 600; color: var(--nexa-primary); font-size: 0.86rem;">SEO Specialist</div>
+        <div style="font-size: 0.76rem; color: var(--nexa-text-secondary); margin-top: 4px;">Reports to: Senior SEO &bull; Primary executor of SEO strategy</div>
+      </div>
+      <div style="padding: 14px; background: var(--nexa-white); border: 1px solid var(--nexa-border); border-radius: 10px;">
+        <div style="font-weight: 600; color: var(--nexa-primary); font-size: 0.86rem;">Junior SEO Specialist</div>
+        <div style="font-size: 0.76rem; color: var(--nexa-text-secondary); margin-top: 4px;">Reports to: SEO Specialist &bull; Off-page, outreach & support</div>
+      </div>
+      <div style="padding: 14px; background: var(--nexa-white); border: 1px solid var(--nexa-border); border-radius: 10px;">
+        <div style="font-weight: 600; color: var(--nexa-primary); font-size: 0.86rem;">Account Manager</div>
+        <div style="font-size: 0.76rem; color: var(--nexa-text-secondary); margin-top: 4px;">Reports to: AM Lead &bull; Client comms, reporting, invoicing</div>
+      </div>
+      <div style="padding: 14px; background: var(--nexa-white); border: 1px solid var(--nexa-border); border-radius: 10px;">
+        <div style="font-weight: 600; color: var(--nexa-primary); font-size: 0.86rem;">Developer</div>
+        <div style="font-size: 0.76rem; color: var(--nexa-text-secondary); margin-top: 4px;">Reports to: Tech Lead &bull; Technical SEO fixes, CMS, speed</div>
+      </div>
+      <div style="padding: 14px; background: var(--nexa-white); border: 1px solid var(--nexa-border); border-radius: 10px;">
+        <div style="font-weight: 600; color: var(--nexa-primary); font-size: 0.86rem;">Content Lead</div>
+        <div style="font-size: 0.76rem; color: var(--nexa-text-secondary); margin-top: 4px;">Reports to: AM/Head of Search &bull; QA, publishing oversight</div>
+      </div>
+      <div style="padding: 14px; background: var(--nexa-white); border: 1px solid var(--nexa-border); border-radius: 10px;">
+        <div style="font-weight: 600; color: var(--nexa-primary); font-size: 0.86rem;">Content Writer</div>
+        <div style="font-size: 0.76rem; color: var(--nexa-text-secondary); margin-top: 4px;">Reports to: Content Lead &bull; Blogs, pages, meta copy</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    NEXA Digital &bull; Master SOP Workflow &bull; Version 1.0 &bull; March 2026
+  </div>
+
+</div>
+</body>
+</html>
